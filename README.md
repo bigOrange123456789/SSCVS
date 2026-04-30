@@ -44,7 +44,7 @@ Trained models can be downloaded from here. [[Xunlei Drive](https://pan.xunlei.c
 <!-- Put the weights in the "logs/" directory.   -->
 
 #### 5. Trained Data
-XCAD Dataset can be down from here. [[Xunlei Drive](https://pan.xunlei.com/s/VOrR5RAQcjOPSwjwyLkGDVErA1?pwd=vb8g#)].   
+Dataset can be down from here. [[Xunlei Drive](https://pan.xunlei.com/s/VOrR5RAQcjOPSwjwyLkGDVErA1?pwd=vb8g#)].   
 
 #### 6. Historical codes
 We have archived historical codes used for ablation experiments and other evaluation tests.
