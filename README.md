@@ -1,6 +1,6 @@
 # Self-Supervised X-Ray Coronary Angiography Segmentation with Vessel-Aware Synthesis Learning (IEEE JBHI, 2026. 04)
 
-[**📖 Paper**]([https://arxiv.org/abs/2505.23601](https://ieeexplore.ieee.org/document/11488688))
+[**📖 Paper**]((https://ieeexplore.ieee.org/document/11488688))
 
 Shuang Liang<sup>1</sup> Zhicheng Liu<sup>1</sup> Guangyuan Liu<sup>1</sup> Tianliang Yao<sup>2</sup> Chunyi Yang<sup>1</sup> Peng Qi<sup>2,3✉</sup>
 
@@ -76,6 +76,8 @@ If you find this work helpful for your project, please consider citing our paper
 
 ```
 
+This is our paper:
+["Self-Supervised X-Ray Coronary Angiography Segmentation with Vessel-Aware Synthesis Learning", Accepted by JBHI 2026](https://ieeexplore.ieee.org/document/11488688)
 
 This is our baseline work:
 ["FreeCOS: Self-Supervised Learning from Fractals and Unlabeled Images for Curvilinear Object Segmentation", Accepted by ICCV 2023](https://arxiv.org/abs/2307.07245)
