@@ -8,6 +8,7 @@
   <a href="https://ieeexplore.ieee.org/document/11488688"><img src="https://img.shields.io/badge/Paper-IEEE%20JBHI%202026-blue" alt="Paper"></a>
   <a href="https://doi.org/10.1109/JBHI.2026.3685986"><img src="https://img.shields.io/badge/DOI-10.1109%2FJBHI.2026.3685986-lightgrey" alt="DOI"></a>
   <img src="https://img.shields.io/badge/Learning-Self--Supervised-orange" alt="Self-supervised">
+  <img src="https://img.shields.io/badge/Follow--up-PIAD%20(AAAI%202027)-purple" alt="Follow-up: PIAD">
 </p>
 
 <p align="center">
@@ -19,9 +20,10 @@
   <a href="#-overview">🔍 Overview</a> ·
   <a href="#-downloads">📦 Downloads</a> ·
   <a href="#-usage">🚀 Usage</a> ·
+  <a href="#-contact">📬 Contact</a> ·
   <a href="#-cite-sscvs">📜 Cite SSCVS</a> ·
-  <a href="#-related-publications-in-this-series">📚 Related papers</a> ·
-  <a href="#-contact">📬 Contact</a>
+  <a href="#-follow-up-work">🔭 Follow-up work</a> ·
+  <a href="#-related-publications-in-this-series">📚 Related papers</a>
 </p>
 
 <details>
@@ -43,9 +45,9 @@
 
 | Resource | Download | Access code |
 | --- | --- | :---: |
-| 🧩 Trained models | [Xunlei Drive](https://pan.xunlei.com/s/VOrR3FfC61LLMqoTIomfFAPFA1?pwd=r9s8#) | `r9s8` |
-| 🎞️ Training data | [Xunlei Drive](https://pan.xunlei.com/s/VOrR5RAQcjOPSwjwyLkGDVErA1?pwd=vb8g#) | `vb8g` |
-| 🗂️ Historical code (ablation and additional evaluation) | [Xunlei Drive](https://pan.xunlei.com/s/VOrQycW9Xuiq3U095r3LBFg3A1?pwd=k5w3#) | `k5w3` |
+| 🧩 Trained models | [Xunlei Drive](https://pan.xunlei.com/s/VOrR3FfC61LLMqoTIomfFAPFA1?pwd=r9s8) | `r9s8` |
+| 🖼️ Training data | [Xunlei Drive](https://pan.xunlei.com/s/VOrR5RAQcjOPSwjwyLkGDVErA1?pwd=vb8g) | `vb8g` |
+| 🗂️ Historical code (ablation and additional evaluation) | [Xunlei Drive](https://pan.xunlei.com/s/VOrQycW9Xuiq3U095r3LBFg3A1?pwd=k5w3) | `k5w3` |
 
 <!-- Put the weights in the "logs/" directory. -->
 
@@ -99,6 +101,31 @@ If you use SSCVS in your research, please cite our paper.
 }
 ```
 
+## 🔭 Follow-up work
+
+### 🫀 Motion-semantic decomposition of XCA videos
+
+[PIAD: Prior-Internalized Adaptive Decomposition of Motion-Semantic Layers in X-ray Coronary Angiography Videos](#)  
+🎉 *AAAI 2027 · Main Technical Track*
+
+PIAD builds on SSCVS and extends it from XCA images to XCA videos. It splits video dynamics into rigid, soft, and fluid layers, which leads to cleaner vessel representations. SSCVS serves as one of its downstream segmentation models.
+
+<details>
+<summary>📋 BibTeX</summary>
+
+```bibtex
+@inproceedings{liang2027piad,
+  author    = {Liang, Shuang and Liu, Zhicheng and Yang, Chunyi and
+               Yao, Tianliang and Wang, Yu and Qi, Peng},
+  title     = {{PIAD}: Prior-Internalized Adaptive Decomposition of Motion-Semantic
+               Layers in {X-ray} Coronary Angiography Videos},
+  booktitle = {Proceedings of the {AAAI} Conference on Artificial Intelligence},
+  year      = {2027}
+}
+```
+
+</details>
+
 ## 📚 Related publications in this series
 
 ### 🤖 Image-guided robotic catheterization
@@ -148,31 +175,6 @@ If you use SSCVS in your research, please cite our paper.
   pages     = {248--266},
   doi       = {10.1109/RBME.2025.3641383}
 }
-
-## 🔭 Follow-up work
-
-### 🫀 Motion-semantic decomposition of XCA videos
-
-[PIAD: Prior-Internalized Adaptive Decomposition of Motion-Semantic Layers in X-ray Coronary Angiography Videos](#)  
-🎉 *AAAI 2027 · Main Technical Track*
-
-PIAD builds on SSCVS and extends it from XCA images to XCA videos. It splits video dynamics into rigid, soft, and fluid layers, which leads to cleaner vessel representations. SSCVS serves as one of its downstream segmentation models.
-
-<details>
-<summary>📋 BibTeX</summary>
-
-```bibtex
-@inproceedings{liang2027piad,
-  author    = {Liang, Shuang and Liu, Zhicheng and Yang, Chunyi and
-               Yao, Tianliang and Wang, Yu and Qi, Peng},
-  title     = {{PIAD}: Prior-Internalized Adaptive Decomposition of Motion-Semantic
-               Layers in {X-ray} Coronary Angiography Videos},
-  booktitle = {Proceedings of the {AAAI} Conference on Artificial Intelligence},
-  year      = {2027}
-}
-```
-
-</details>
 ```
 
 </details>
