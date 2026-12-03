@@ -79,6 +79,7 @@ If you are interested in our work, please feel free to contact us:
 
 - 📧 [2814255951@qq.com](mailto:2814255951@qq.com)
 - 📧 [2411497@tongji.edu.cn](mailto:2411497@tongji.edu.cn)
+- 📧 [tlyao@link.cuhk.edu.hk](mailto:tlyao@link.cuhk.edu.hk)
 
 ## 📜 Cite SSCVS
 
